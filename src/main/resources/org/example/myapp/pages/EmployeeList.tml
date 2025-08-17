@@ -1,0 +1,27 @@
+<html xmlns:t="http://tapestry.apache.org/schema/tapestry_5_0_0.xsd">
+<head>
+    <title>Employee List</title>
+</head>
+<body>
+
+<!-- Turquoise Header -->
+<div class="header-section">
+    <h2>Employee List</h2>
+    <div style="text-align: right;">
+        <t:companyheader/>
+    </div>
+</div>
+
+<!-- Table Container -->
+<div class="table-section">
+    <t:grid source="employees" row="employee" class="table table-bordered table-striped">
+        <t:parameter name="employeeIdCell">
+            <t:pagelink page="EmployeeDetails" context="employee.employeeId">
+                ${employee.employeeId}
+            </t:pagelink>
+        </t:parameter>
+    </t:grid>
+</div>
+
+</body>
+</html>

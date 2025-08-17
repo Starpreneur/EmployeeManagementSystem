@@ -1,0 +1,72 @@
+<html xmlns:t="http://tapestry.apache.org/schema/tapestry_5_4.xsd" lang="">
+<head>
+    <title>Create Employee</title>
+</head>
+<body>
+<div class="header-section">
+    <h2>Create Employee</h2>
+    <div style="text-align: right;">
+        <t:companyheader />
+    </div>
+</div>
+
+<div class="form-card">
+<t:form t:id="saveEmployee">
+    <div class="form-grid">
+        <div class="form-row">
+            <div class="form-group">
+                <label>Name:</label>
+                <t:textField t:id="nameField" value="employeeName" class="form-control"></t:textField>
+            </div>
+            <div class="form-group">
+                <label>Email:</label>
+                <t:textField t:id="emailField" value="email"></t:textField>
+            </div>
+            <div class="form-group">
+                <label>Password:</label>
+                <t:passwordField t:id="passwordField" value="password"></t:passwordField>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label>Age:</label>
+                <t:textField t:id="ageField" value="age" class="form-control"></t:textField>
+            </div>
+            <div class="form-group">
+                <label>Designation :</label>
+                <t:textField t:id="designationField" value="designation" div="form-control"></t:textField>
+            </div>
+            <div class="form-group">
+                <label>Birth-Date :</label>
+                <t:datefield t:id="birthdayField" value="birthday" class="form-control"></t:datefield>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label>Gender :</label>
+                <t:textField t:id="genderField" value="gender" class="form-control"></t:textField>
+            </div>
+        </div>
+    </div>
+
+    <div class="form-row">
+        <div>
+            <t:BankDetails bankName="bankName"
+                           IFSCCode="IFSCCode"
+                           accountNumber="accountNumber"
+                           IBAN="IBAN"
+                           country="country"
+                           city="city"
+                           branchName="branchName"/>
+        </div>
+    </div>
+
+    <div class="form-group" style="text-align: center; width: 100%;">
+        <t:submit class="btn btn-large btn-primary" value="Sign In"/>
+    </div>
+</t:form>
+</div>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<html xmlns:t="http://tapestry.apache.org/schema/tapestry_5_4.xsd">
+<head>
+    <title>Employee Details</title>
+</head>
+<body>
+<h2>Employee Details</h2>
+<div style="text-align: right;">
+    <t:companyheader />
+</div>
+<div><strong>Employee Id : </strong>${employeeId}</div>
+<div><strong>Employee Name : </strong>${employeeName}</div>
+<div><strong>Email : </strong>${email}</div>
+<div><strong>Age : </strong>${age}</div>
+<div><Strong>BirthDay : </Strong>${birthday}</div>
+<div><strong>Gender : </strong>${gender}</div>
+<t:zone t:id="designationZone">
+    <p><strong>Designation : </strong>${designation}</p>
+</t:zone>
+
+<t:actionlink t:id="showEmployeeImage">View Employee Image</t:actionlink>
+<t:if test="employeeImage">
+    <img src="${employeeImage}" alt="Employee Image" class="employee-photo"/>
+</t:if>
+
+<t:if test="isAdmin">
+    <div>
+    <t:pagelink page="EditEmployee" context="${employeeId}">
+        <button type="button" class="btn btn-warning">Edit</button>
+    </t:pagelink>
+        <t:zone t:id="promoteZone">
+        <t:PromoteEmployee employeeId="employeeId" />
+        </t:zone>
+    </div>
+</t:if>
+<div>
+<t:showEmployeeBankDetails bankDetailsReq="bankDetailsReq" />
+</div>
+
+<div>
+    <t:pagelink page="Login">
+        <button type="button" class="btn btn-primary">Go to Login</button>
+    </t:pagelink>
+</div>
+<div>
+<t:pagelink page="EditBankDetails" context="${employeeId}" class="btn btn-primary">
+    Edit Bank Details
+</t:pagelink>
+    <t:pagelink page="EmployeeFeedBack" class="btn btn-primary">
+        FeedBack
+    </t:pagelink>
+</div>
+
+
+<div>
+    <t:employeebirthday gender="gender" birthDate="birthDay"/>
+</div>
+
+</body>
+</html>

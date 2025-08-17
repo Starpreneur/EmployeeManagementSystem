@@ -1,0 +1,62 @@
+<html xmlns:t="http://tapestry.apache.org/schema/tapestry_5_4.xsd">
+<head>
+    <title>Edit Employee Bank Details</title>
+</head>
+<body>
+<div class="header-section">
+    <h2>Edit Bank Details</h2>
+    <div style="text-align: right;">
+        <t:companyHeader/>
+    </div>
+</div>
+<div class="form-card">
+    <t:form t:id="editBankDetailsForm">
+        <div class="form-grid">
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Bank Name : </label>
+                    <t:textField value="bankName" class="form-control"></t:textField>
+                </div>
+                <div class="form-group">
+                    <label>Account Number : </label>
+                    <t:textField value="accountNumber" class="form-control"></t:textField>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>IFSC Code : </label>
+                    <t:textField value="ifscCode" class="form-control"></t:textField>
+                </div>
+                <div class="form-group">
+                    <label>IBAN : </label>
+                    <t:textField value="iban" class="form-control"></t:textField>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Country : </label>
+                    <t:textField value="country" class="form-control"></t:textField>
+                </div>
+                <div class="form-group">
+                    <label>City : </label>
+                    <t:textField value="city" class="form-control"></t:textField>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Branch : </label>
+                    <t:textField value="branch" class="form-control"></t:textField>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-group" style="text-align: center; width: 100%;">
+            <t:submit class="btn btn-large btn-primary" value="Submit"/>
+        </div>
+    </t:form>
+</div>
+</body>
+</html>

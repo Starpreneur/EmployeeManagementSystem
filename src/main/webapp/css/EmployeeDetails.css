@@ -1,0 +1,97 @@
+/* General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #003366;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Header Styling */
+h2 {
+    font-size: 26px;
+    color: #003366;
+    text-align: center;
+    margin-bottom: 20px;
+    animation: fadeInDown 1s ease-in-out;
+}
+
+/* Page Container */
+.details-container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    max-width: 600px;
+    width: 90%;
+    text-align: left;
+    animation: slideIn 1s ease-in-out;
+}
+
+/* Employee Info Styling */
+.details-container p {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+/* Links Styling */
+.links-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.links-container a {
+    display: block;
+    margin: 8px 0;
+    text-decoration: none;
+    color: #001122;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Buttons Styling */
+.buttons-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 20px;
+    width: 100%;
+}
+
+button {
+    padding: 12px 18px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.btn-warning {
+    background-color: #ffcc00;
+    color: #003366;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* Image Styling */
+.employee-photo {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+    border-radius: 10px;
+}

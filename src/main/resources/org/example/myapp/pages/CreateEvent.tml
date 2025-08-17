@@ -1,0 +1,61 @@
+<html xmlns:t="http://tapestry.apache.org/schema/tapestry_5_4.xsd">
+<head>
+    <title>Create Event</title>
+</head>
+<body>
+<div class="header-section">
+    <h2>Create Event</h2>
+    <div style="text-align: right;">
+        <t:companyheader/>
+    </div>
+</div>
+<div class="tab-nav">
+    <t:pagelink page="CreateEvent" class="tab">Create Event</t:pagelink>
+    <t:pagelink page="ShowEvents" class="tab">Events</t:pagelink>
+    <t:pagelink page="SearchEvents" class="tab">Search Events</t:pagelink>
+    <t:pagelink page="SaveEmployee" class="tab">Add Employee</t:pagelink>
+    <t:pagelink page="ShowLeaveApplications" class="tab">Leave Applications</t:pagelink>
+    <t:pagelink page="EmployeeList" class="tab">Employee List</t:pagelink>
+    <t:pagelink page="LeaveBalance" class="tab">Leave Balance</t:pagelink>
+</div>
+<div class="form-card">
+    <t:form t:id="CreateEvent">
+        <div class="form-row">
+            <div class="form-group">
+                <label>Event : </label>
+                <t:textfield t:id="title" value="title" class="form-control"></t:textfield>
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="form-group">
+                <label>Start Date : </label>
+                <t:datefield t:id="startDate" value="startDate" class="form-control"></t:datefield>
+            </div>
+            <div class="form-group">
+                <label>End Date : </label>
+                <t:datefield t:id="endDate" value="endDate" class="form-control"></t:datefield>
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="form-group">
+                <label>Description : </label>
+                <t:textarea t:id="description" value="description" class="form-control"></t:textarea>
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="form-group">
+                <label>Location : </label>
+                <t:textfield t:id="location" value="location" class="form-control"></t:textfield>
+            </div>
+            <div class="form-group">
+                <label>Type : </label>
+                <t:select t:id="type" value="type" model="eventModel"></t:select>
+            </div>
+        </div>
+        <div class="form-group" style="text-align: center; width: 100%;">
+            <t:submit class="btn btn-large btn-primary" value="Create Event"/>
+        </div>
+    </t:form>
+</div>
+</body>
+</html>

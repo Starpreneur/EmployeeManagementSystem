@@ -1,0 +1,20 @@
+
+
+<t:container xmlns:t="http://tapestry.apache.org/schema/tapestry_5_4.xsd">
+    <t:if t:test="pageLink">
+    <t:pagelink page="prop:pageLink">
+    <div class="card">
+        <span class="icon">${icon}</span>
+        <span class="label">${label}</span>
+        <span class="value">${value}</span>
+    </div>
+    </t:pagelink>
+    </t:if>
+    <t:if t:test="!pageLink">
+            <div class="card">
+                <span class="icon">${icon}</span>
+                <span class="label">${label}</span>
+                <span class="value">${value}</span>
+            </div>
+    </t:if>
+</t:container>

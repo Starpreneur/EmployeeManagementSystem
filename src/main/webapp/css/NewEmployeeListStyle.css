@@ -1,0 +1,78 @@
+/* General page styling */
+body {
+    background-color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header section - turquoise background */
+.header-section {
+    background-color: #40e0d0;
+    color: white;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+}
+
+.header-section h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Company header component inside header */
+.header-section t\\:companyheader {
+    text-align: right;
+}
+
+/* Grid table container */
+.table-section {
+    background-color: #f8f9fa;
+    margin: 30px;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+}
+
+/* Table styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+table thead th {
+    background-color: #e0f7f7;
+    color: #333;
+    font-weight: 600;
+    padding: 10px;
+    border: 1px solid #dee2e6;
+}
+
+table tbody td {
+    padding: 10px;
+    border: 1px solid #dee2e6;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #fdfdfd;
+}
+
+table tbody tr:hover {
+    background-color: #eef7fa;
+    transition: background-color 0.2s ease;
+}
+
+/* PageLink inside grid */
+a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+}

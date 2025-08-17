@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f8fa;
+}
+
+/* HEADER (turquoise bar) */
+.header-section {
+    background-color: #40E0D0;
+    height: 70px; /* 🔹 Match approximate height of company-header */
+    margin-right: 250px; /* Align with fixed header on right */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 24px;
+    color: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.header-section h2 {
+    margin: 0;
+    font-size: 1.75rem;
+}
+
+    /* Top tab navigation */
+ .tab-nav {
+     background-color: #e0f7f5;
+     border-bottom: 1px solid #40E0D0;
+     display: flex;
+     padding: 6px 20px;
+     gap: 10px;
+     justify-content: flex-start;
+     flex-wrap: wrap;
+ }
+
+    .tab-nav .tab {
+        padding: 10px 16px;
+        text-decoration: none;
+        color: #007B7F;
+        background-color: #ffffff;
+        border: 1px solid #40E0D0;
+        border-bottom: none;
+        border-radius: 8px 8px 0 0;
+        font-weight: 500;
+        transition: background-color 0.2s;
+    }
+
+    .tab-nav .tab:hover {
+        background-color: #d6f2f0;
+    }
+
+    .tab-nav .tab:active,
+    .tab-nav .tab:focus {
+        background-color: #40E0D0;
+        color: white;
+    }
+
+
+/* Card container below header */
+.card {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 32px;
+    margin: 40px auto;
+    max-width: 700px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    position: relative;
+    left: 0;
+    right: 0;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Space between search blocks */
+.card > div + div {
+    margin-top: 24px;
+}

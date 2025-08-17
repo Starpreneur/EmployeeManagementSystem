@@ -1,0 +1,27 @@
+<html xmlns:t="http://tapestry.apache.org/schema/tapestry_5_4.xsd">
+    <head>
+        <title>Upload Message</title>
+    </head>
+    <body>
+    <div class="header-section">
+        <h2>Upload message</h2>
+        <div style="text-align: right;">
+            <t:companyheader/>
+        </div>
+    </div>
+
+    <div class="tab-nav">
+        <t:pagelink page="Login" class="tab">Logout</t:pagelink>
+        <t:pagelink page="AdminHomePage" class="tab">HomePage</t:pagelink>
+    </div>
+
+    <div class="message-card">
+        <h2>${uploadMessage}</h2>
+        <t:if test="docViewPdfUrl">
+            <object data="${docViewPdfUrl}" type="application/pdf" width="100%" height="400px">
+                <p>Preview not available. <a href="${docViewPdfUrl}" target="_blank">Download PDF</a></p>
+            </object>
+        </t:if>
+    </div>
+    </body>
+</html>

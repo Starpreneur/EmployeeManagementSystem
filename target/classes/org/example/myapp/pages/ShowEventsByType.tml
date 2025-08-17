@@ -1,0 +1,46 @@
+<html xmlns:t="http://tapestry.apache.org/schema/tapestry_5_4.xsd">
+<head>
+    <title>${type} Events</title>
+</head>
+<body>
+    <div class="header-section">
+        <h2>Events List by Dates</h2>
+        <div style="text-align: right;">
+            <t:companyheader/>
+        </div>
+    </div>
+    <div class="tab-nav">
+        <t:pagelink page="AdminHomePage" class="tab">Home Page</t:pagelink>
+        <t:pagelink page="Login" class="tab">Login</t:pagelink>
+        <t:pagelink page="SaveEmployee" class="tab">Create Employee</t:pagelink>
+        <t:pagelink page="EmployeeList" class="tab">Employee List</t:pagelink>
+        <t:pagelink page="EditEmployee" class="tab">Edit Employee</t:pagelink>
+    </div>
+    <div class="table-wrapper">
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>Title</th>
+                    <th>Description</th>
+                    <th>Start Date</th>
+                    <th>End Date</th>
+                    <th>Location</th>
+                    <th>Created By</th>
+                </tr>
+            </thead>
+            <tbody>
+                <t:loop source="eventsList" value="event">
+                    <tr>
+                        <td>${event.title}</td>
+                        <td>${event.description}</td>
+                        <td>${event.startDate}</td>
+                        <td>${event.endDate}</td>
+                        <td>${event.location}</td>
+                        <td>${event.createdBy}</td>
+                    </tr>
+                </t:loop>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

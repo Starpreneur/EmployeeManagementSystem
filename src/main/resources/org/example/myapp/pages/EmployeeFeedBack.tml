@@ -1,0 +1,76 @@
+<html xmlns:t="http://tapestry.apache.org/schema/tapestry_5_4.xsd" lang="">
+<head>
+    <title>Employee FeedBack Form</title>
+</head>
+<body>
+<h2>Employee Feedback</h2>
+<div style="text-align: right;">
+    <t:companyheader />
+</div>
+<div class="form-card">
+
+        <t:zone t:id="feedBackZone">
+            <t:if test="!submitted">
+                <t:form t:id="feedBackForm" zone="feedBackZone">
+                    <div class="form-grid">
+                       <div class="form-row">
+                            <div class="form-group">
+                                <label>Name :</label>
+                                <t:textField t:id="nameField" value="name" class="form-control"></t:textField>
+                            </div>
+                            <div class="form-group">
+                                <label>Department :</label>
+                                <t:select t:id="department" model="departmentModel" class="form-control"></t:select>
+                            </div>
+                       </div>
+                       <div class="form-row">
+                            <div class="form-group">
+                                <label>Satisfaction :</label>
+                                <t:select t:id="satisfaction" model="satisfactionModel" class="form-control"></t:select>
+                            </div>
+                            <div class="form-group">
+                                <label>FeedBack :</label>
+                                <t:textArea t:id="feedBackField" value="feedBack" rows="4" class="form-control"></t:textArea>
+                            </div>
+                       </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Would You recommend us : </label>
+                                    <t:radioGroup value="recommend">
+                                        <label><t:radio value="'Yes'" class="form-check-input"/>Yes</label>
+                                        <label><t:radio value="'No'" class="form-check-input"/>No</label>
+                                    </t:radioGroup>
+                            </div>
+                            <div class="form-group">
+                                <label>Are you satisfied with working hours : </label>
+                                <t:radioGroup value="satisfiedWithWorkingHours">
+                                    <label><t:radio value="'Yes'" class="form-check-input"/>Yes</label>
+                                    <label><t:radio value="'No'" class="form-check-input"/>No</label>
+                                </t:radioGroup>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>
+                               <t:checkBox value="agreeToTerms"/>I agree to the terms
+                            </label>
+                        </div>
+
+                        <div class="form-group" style="text-align: center; width: 100%;">
+                            <t:submit class="btn btn-large btn-primary" value="Submit Feedback" />
+                        </div>
+                    </div>
+                </t:form>
+            </t:if>
+
+            <t:if test="submitted">
+                <div class="thank-you">
+                    ✅ Thank you for your feedback, <strong>${name}</strong>!
+                </div>
+            </t:if>
+
+        </t:zone>
+</div>
+</body>
+</html>

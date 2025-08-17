@@ -1,0 +1,21 @@
+<html xmlns:t="http://tapestry.apache.org/schema/tapestry_5_4.xsd">
+<head>
+    <title>Search Employee</title>
+</head>
+<body>
+
+<t:form t:id="searchForm">
+    <h2>Employee Search</h2>
+    <label>Enter :</label>
+    <t:textfield t:id="query" value="query"
+                 clientId="queryField"
+                 mixins="AutoComplete"
+                 searchUrl="employee-autocomplete" ></t:textfield>
+    <t:submit class="btn btn-large btn-primary" value="Search"></t:submit>
+</t:form>
+
+<t:if test="employees">
+    <t:grid source="employees"></t:grid>
+</t:if>
+</body>
+</html>

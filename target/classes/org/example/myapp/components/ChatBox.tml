@@ -1,0 +1,31 @@
+<html xmlns:t="http://tapestry.apache.org/schema/tapestry_5_4.xsd">
+<body>
+<div class="chatbox-card">
+
+    <input type="checkbox" id="chatbox-toggle" class="chatbox-toggle" />
+
+    <!-- Header bar -->
+    <label for="chatbox-toggle" class="chatbox-header">
+        <span class="title">AetherBot</span>
+        <span class="minimize-btn">−</span>
+    </label>
+    <t:form t:id="chatBoxForm">
+        <t:zone t:id="chatZone">
+                <div class="messages">
+                    <t:loop value="message" source="messages" formState="iteration">
+                        <div class="${message.from}">
+                            ${message.from} : ${message.text}
+                        </div>
+                    </t:loop>
+                </div>
+        </t:zone>
+        <div class="form-group">
+        <label>Ask AetherBot</label>
+        <t:textField value="userQuery" placeholder="Type your question....." class="chat-input"></t:textField>
+        <t:submit value="ask" class="chat-send"></t:submit>
+        </div>
+    </t:form>
+</div>
+</body>
+</html>
+

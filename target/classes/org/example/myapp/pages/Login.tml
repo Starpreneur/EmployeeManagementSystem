@@ -1,0 +1,22 @@
+<html xmlns:t="http://tapestry.apache.org/schema/tapestry_5_4.xsd" lang="">
+<head>
+    <title>Login</title>
+</head>
+<body>
+<h2>Welcome to Employee Management System!</h2>
+<div style="text-align: right;">
+    <t:companyheader />
+</div>
+
+<div class="form-card">
+    <t:form t:id="login">
+        <div class="form-grid">
+            <h2>Please SignIn</h2>
+            <t:textfield t:id="email" placeholder="Email address" class="form-control"></t:textfield>
+            <t:passwordfield t:id="password" placeholder="password" required="true" class="form-control"></t:passwordfield>
+            <t:submit class="btn btn-large btn-primary" value="Sign in"></t:submit>
+        </div>
+    </t:form>
+</div>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<html xmlns:t="http://tapestry.apache.org/schema/tapestry_5_4.xsd">
+<head>
+    <title>Admin Home Page</title>
+</head>
+<body>
+    <div class="header-section">
+        <h2>Admin Home Page</h2>
+       <div style="text-align: right;">
+           <t:companyheader/>
+       </div>
+    </div>
+
+    <div class="tab-nav">
+        <t:pagelink page="Login" class="tab">Logout</t:pagelink>
+    </div>
+
+<!-- Main layout: Sidebar + Content -->
+    <div class="main-layout">
+        <div class="sidebar-nav">
+            <t:pagelink page="CreateEvent" class="sidebar">Create Event</t:pagelink>
+            <t:pagelink page="ShowEvents" class="sidebar">Events</t:pagelink>
+            <t:pagelink page="SearchEvents" class="sidebar">Search Events</t:pagelink>
+            <t:pagelink page="SaveEmployee" class="sidebar">Add Employee</t:pagelink>
+            <t:pagelink page="ShowLeaveApplications" class="sidebar">Leave Applications</t:pagelink>
+            <t:pagelink page="EmployeeList" class="sidebar">Employee List</t:pagelink>
+            <t:pagelink page="LeaveBalance" class="sidebar">Leave Balance</t:pagelink>
+            <t:pagelink page="DocumentUpload" class="sidebar">Upload Document</t:pagelink>
+            <t:pagelink page="DownloadCalendar" class="sidebar">Download Calendar</t:pagelink>
+        </div>
+        <div class="main-content">
+            <div class="card-grid">
+                <t:loop source="summaryCardRQList" value="currentCard">
+                   <t:summarycard summaryCardRQ="currentCard"/>
+                </t:loop>
+            </div>
+        </div>
+    </div>
+
+    <div class="chatbox-area">
+    <t:chatbox employee="loggedInUser.employeeName"/>
+    </div>
+</body>
+</html>

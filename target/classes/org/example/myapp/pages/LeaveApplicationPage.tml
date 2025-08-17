@@ -1,0 +1,70 @@
+<html xmlns:t="http://tapestry.apache.org/schema/tapestry_5_4.xsd">
+<head>
+    <title>Apply Leave</title>
+</head>
+<body>
+<div class="header-section">
+    <h2>Leave Application Section</h2>
+    <div style="text-align: right;">
+        <t:companyHeader/>
+    </div>
+</div>
+<div class="form-card">
+    <t:form t:id="leaveForm">
+        <div class="form-grid">
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Leave Type :</label>
+                    <t:select t:id="typeOfLeave" value="typeOfLeave" model="leaveTypeModel" class="form-control" zone="leaveZone"/>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>From :</label>
+                    <t:datefield t:id="fromDate" value="fromDate" class="form-control"/>
+                </div>
+                <div class="form-group">
+                    <label>To :</label>
+                    <t:datefield t:id="toDate" value="toDate" class="form-control" />
+                </div>
+            </div>
+
+            <t:zone t:id="leaveZone">
+                <div class="form-group">
+                    <label>Number of leaves left :</label>
+                    <t:textfield value="numOfLeavesLeft" readonly="true" class="form-control"></t:textfield>
+
+                    <t:if test="exceedNumOfLeaves">
+                        <div class="alert alert-danger">You have selected more days than your available balance.</div>
+                    </t:if>
+                </div>
+            </t:zone>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Half Day :</label>
+                    <t:radioGroup value="halfDay">
+                       <label><t:radio value="true" class="form-check-input"/>Yes</label>
+                        <label><t:radio value="false" class="form-check-input"/>No</label>
+                    </t:radioGroup>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Reason :</label>
+                    <t:textArea value="reason" class="form-control"/>
+                </div>
+            </div>
+
+            <div class="form-group" style="text-align: center; width: 100%;">
+                <t:submit class="btn btn-large btn-primary" value="Submit" />
+            </div>
+
+        </div>
+    </t:form>
+
+</div>
+</body>
+</html>

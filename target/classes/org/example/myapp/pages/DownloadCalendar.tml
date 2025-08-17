@@ -1,0 +1,39 @@
+<html xmlns:t="http://tapestry.apache.org/schema/tapestry_5_4.xsd">
+<head>
+    <title>Download Holiday Calendar</title>
+</head>
+<body>
+    <div class="header-section">
+        <h2>Download Holiday Calendar</h2>
+        <div style="text-align: right;">
+            <t:companyheader/>
+        </div>
+    </div>
+
+
+        <div class="form-card">
+            <t:zone t:id="calendarZone">
+                <t:form t:id="calendarForm" zone="calendarZone">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Enter year : </label>
+                            <t:textField value="year" class="form-control"></t:textField>
+                        </div>
+                    </div>
+
+                    <div class="form-group" style="text-align: center; width: 100%;">
+                        <t:submit class="btn btn-large btn-primary" value="Download"/>
+                    </div>
+                </t:form>
+
+
+                <t:if test="employeeHolidays">
+                <div class="table-section">
+                    <t:grid source="employeeHolidays" row="employeeHoliday" class="table table-bordered table-striped"></t:grid>
+                </div>
+                </t:if>
+            </t:zone>
+        </div>
+
+</body>
+</html>

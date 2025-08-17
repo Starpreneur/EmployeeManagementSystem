@@ -1,0 +1,31 @@
+<html xmlns:t="http://tapestry.apache.org/schema/tapestry_5_4.xsd">
+<head>
+    <title>Search Events</title>
+</head>
+<div class="header-section">
+    <h2>Search Events</h2>
+    <div style="text-align: right;">
+        <t:companyheader/>
+    </div>
+</div>
+<body>
+<div class="tab-nav">
+    <t:pagelink page="AdminHomePage" class="tab">Home Page</t:pagelink>
+    <t:pagelink page="Login" class="tab">Login</t:pagelink>
+    <t:pagelink page="SaveEmployee" class="tab">Create Employee</t:pagelink>
+    <t:pagelink page="EmployeeList" class="tab">Employee List</t:pagelink>
+    <t:pagelink page="EditEmployee" class="tab">Edit Employee</t:pagelink>
+</div>
+<div class="card">
+    <div>
+        <t:searcheventbytype/>
+    </div>
+    <div>
+        <t:searcheventsbydates/>
+    </div>
+    <div>
+        <t:searcheventsbycreator/>
+    </div>
+</div>
+</body>
+</html>

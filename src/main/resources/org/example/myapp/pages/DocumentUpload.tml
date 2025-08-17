@@ -1,0 +1,58 @@
+<html xmlns:t="http://tapestry.apache.org/schema/tapestry_5_4.xsd">
+    <head>
+        <title>Upload Document</title>
+    </head>
+<body>
+    <div class="header-section">
+        <h2>Document upload</h2>
+        <div class="text-align: right;">
+             <t:companyheader/>
+        </div>
+    </div>
+    <div class="tab-nav">
+        <t:pagelink page="CreateEvent" class="tab">Create Event</t:pagelink>
+        <t:pagelink page="ShowEvents" class="tab">Events</t:pagelink>
+        <t:pagelink page="SearchEvents" class="tab">Search Events</t:pagelink>
+        <t:pagelink page="SaveEmployee" class="tab">Add Employee</t:pagelink>
+        <t:pagelink page="ShowLeaveApplications" class="tab">Leave Applications</t:pagelink>
+        <t:pagelink page="EmployeeList" class="tab">Employee List</t:pagelink>
+        <t:pagelink page="LeaveBalance" class="tab">Leave Balance</t:pagelink>
+    </div>
+    <div class="form-card">
+            <t:form t:id="uploadForm" enctype="multipart/form-data">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Document</label>
+                        <t:upload t:id="docUpload" class="form-control"></t:upload>
+                    </div>
+                    <div class="form-group">
+                        <label>Document Type : </label>
+                        <t:select t:id="documentType" t:model="docTypeModel" class="form-control"></t:select>
+                    </div>
+                    <div class="form-group">
+                        <label>Description : </label>
+                        <t:textArea value="description" class="form-control"></t:textArea>
+                    </div>
+                    <div class="form-group">
+                        <label>Confidential : </label>
+                        <t:radioGroup value="isConfidential">
+                            <label><t:radio value="'yes'" class="form-check-input"/>Yes</label>
+                            <label><t:radio value="'no'" class="form-check-input"/>No</label>
+                        </t:radioGroup>
+                    </div>
+                    <div class="form-group" style="text-align: center; width: 100%;">
+                        <t:submit class="btn btn-large btn-primary" value="Upload" />
+                    </div>
+                </div>
+            </t:form>
+
+            <t:if test="uploadMessage">
+                <div class="message">${uploadMessage}</div>
+            </t:if>
+
+            <t:if test="docPreviewUrl">
+                <div class="doc">${docPreviewUrl}</div>
+            </t:if>
+    </div>
+</body>
+</html>

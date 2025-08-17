@@ -1,0 +1,165 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+    background-color: #f4f7fa;
+    margin: 0;
+    padding: 0;
+}
+
+.header-section {
+    background: linear-gradient(to right, #1abc9c, #16a085);
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 4px solid #2bc2b0;
+}
+
+.header-section h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.company-header {
+    background-color: #00b3b3; /* Turquoise */
+    color: white;
+    padding: 10px 20px;
+    text-align: right;
+    font-size: 16px;
+    border-bottom-left-radius: 12px;
+    box-shadow: -2px 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.form-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    max-width: 600px;
+    margin: 30px auto;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #333;
+}
+
+.form-control {
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    transition: border-color 0.2s;
+}
+
+.form-control:focus {
+    border-color: #00b3b3;
+    outline: none;
+}
+
+input[type="file"].form-control {
+    padding: 6px;
+}
+
+.form-check-input {
+    margin-right: 6px;
+}
+
+.btn-primary {
+    background-color: #00b3b3;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #009999;
+}
+
+.message {
+    margin-top: 20px;
+    text-align: center;
+    color: green;
+    font-weight: bold;
+}
+
+.doc {
+    margin-top: 20px;
+    text-align: center;
+    font-style: italic;
+    color: #006666;
+}
+
+.tab-nav {
+    display: flex;
+    justify-content: flex-start;
+    gap: 15px;
+    padding: 15px 30px;
+    background-color: #e6f5f7;
+    border-bottom: 2px solid #0099aa;
+}
+
+/* Tab Buttons */
+.tab-nav .tab {
+    text-decoration: none;
+    background-color: #0099aa; /* Turquoise */
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 15px;
+    transition: background-color 0.3s ease, box-shadow 0.2s ease;
+}
+
+/* Hover and Focus Effect */
+.tab-nav .tab:hover,
+.tab-nav .tab:focus {
+    background-color: #007a88;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    color: #fff;
+}
+
+/* Active (if needed) */
+.tab-nav .tab:active {
+    background-color: #005f6b;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .tab-nav {
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 10px;
+        padding: 10px 20px;
+    }
+
+    .tab-nav .tab {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* Optional: Mobile responsiveness */
+@media (max-width: 640px) {
+    .form-card {
+        margin: 20px;
+        padding: 20px;
+    }
+}

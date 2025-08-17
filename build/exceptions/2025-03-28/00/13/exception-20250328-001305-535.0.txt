@@ -1,0 +1,160 @@
+EXCEPTION STACK:
+
+
+        Exception: org.apache.tapestry5.ioc.internal.OperationException
+          Message: Service id 'employeeService' is not defined by any module.
+            trace: Creating instantiator for component class org.example.myapp.pages.SaveEmployee
+                   Running component class transformations on org.example.myapp.pages.SaveEmployee
+
+        Exception: org.apache.tapestry5.commons.util.UnknownValueException
+          Message: Service id 'employeeService' is not defined by any module.
+  availableValues: AvailableValues[Defined service ids: AjaxComponentEventRequestHandler, AjaxComponentEventResultProcessor, AjaxFormUpdateController, AjaxPartialResponseRenderer, AjaxResponseRenderer, AlertManager, ApplicationContext, ApplicationContextCustomizer, ApplicationDefaults, ApplicationGlobals, ApplicationInitializer, ApplicationStateManager, ApplicationStatePersistenceStrategySource, AspectDecorator, AssetBindingFactory, AssetChecksumGenerator, AssetDispatcher, AssetObjectProvider, AssetPathConstructor, AssetPathConverter, AssetSource, AsyncRequestService, BaseURLSource, BeanBlockOverrideSource, BeanBlockSource, BeanModelSource, BindingSource, ChainBuilder, ClassNameLocator, ClasspathAssetAliasManager, ClasspathAssetFactory, ClasspathAssetProtectionRule, ClasspathScanner, ClasspathURLConverter, ClientBehaviorSupport, ClientDataEncoder, ClientPersistentFieldStorage, ClientPersistentFieldStrategy, ClientWhitelist, Compatibility, ComponentClassCache, ComponentClassResolver, ComponentClassTransformWorker, ComponentClassesInvalidationEventHub, ComponentDefaultProvider, ComponentDependencyGraphvizGenerator, ComponentDependencyRegistry, ComponentEventLinkEncoder, ComponentEventLinkTransformer, ComponentEventRequestHandler, ComponentEventResultProcessor, ComponentInstanceResultProcessor, ComponentInstantiatorSource, ComponentLibraryInfoSource, ComponentMessagesInvalidationEventHub, ComponentMessagesSource, ComponentModelSource, ComponentOverride, ComponentPageElementResourcesSource, ComponentProxyFactory, ComponentRequestHandler, ComponentRequestSelectorAnalyzer, ComponentResourceLocator, ComponentSource, ComponentTemplateLocator, ComponentTemplateSource, ComponentTemplatesInvalidationEventHub, CompressionAnalyzer, ContentTypeAnalyzer, Context, ContextAssetFactory, ContextBindingFactory, ContextPathEncoder, ContextValueEncoder, CookieSink, CookieSource, Cookies, CoreJavaScriptStack, CorsHandlerHelper, CorsHttpServletRequestFilter, DashboardManager, DataTypeAnalyzer, DateUtilities, DefaultDataTypeAnalyzer, DefaultImplementationBuilder, DeferredExecution, DeprecationWarning, DynamicTemplateParser, EndOfRequestEventHub, Environment, EnvironmentalShadowBuilder, ExceptionAnalyzer, ExceptionReportWriter, ExceptionReporter, ExceptionTracker, FactoryDefaults, FieldTranslatorSource, FieldValidationSupport, FieldValidatorDefaultSource, FieldValidatorSource, FormControlNameManager, FormSupport, Heartbeat, HiddenFieldLocationRules, Html5Support, HttpRequestBodyConverter, HttpServletRequest, HttpServletRequestHandler, HttpServletResponse, IgnoredPathsFilter, InjectionProvider, InternalComponentInvalidationEventHub, InternalJavaScriptStack, InternalRequestGlobals, JavaScriptStackAssembler, JavaScriptStackPathConstructor, JavaScriptStackSource, JavaScriptSupport, LazyAdvisor, LinkCreationHub, LinkSource, LinkTransformer, LocalizationSetter, LocationRenderer, LoggingAdvisor, LoggingDecorator, MappedEntityManager, MarkupRenderer, MarkupWriterFactory, MasterDispatcher, MasterObjectProvider, MasterStackTraceElementAnalyzer, MessageBindingFactory, MetaDataLocator, MetaWorker, ModuleManager, NullFieldStrategyBindingFactory, NullFieldStrategySource, NumericTranslatorSupport, ObjectRenderer, OpenApiDocumentationGenerator, OpenApiTypeDescriber, OperationAdvisor, PageActivationContextCollector, PageActivator, PageCachingReferenceTypeService, PageClassLoaderContextManager, PageContentTypeAnalyzer, PageDocumentGenerator, PageElementFactory, PageLoader, PageMarkupRenderer, PagePreloader, PageRenderLinkSource, PageRenderLinkTransformer, PageRenderQueue, PageRenderRequestHandler, PageResponseRenderer, PageSource, PartialMarkupRenderer, PartialTemplateRenderer, PathConstructor, PeriodicExecutor, PersistentFieldManager, PersistentLocale, PipelineBuilder, PropBindingFactory, PropertiesFileParser, PropertyAccess, PropertyConduitSource, PropertyShadowBuilder, RegistryStartup, ReloadHelper, Request, RequestExceptionHandler, RequestGlobals, RequestHandler, RequestPageCache, RequestSecurityManager, ResourceChangeTracker, ResourceDigestGenerator, ResourceDigestManager, ResourceMinimizer, ResourceStreamer, Response, ResponseCompressionAnalyzer, ResponseRenderer, RestSupport, SelectModelFactory, ServiceConfigurationListenerHub, ServiceLifecycleSource, ServiceOverride, ServletApplicationInitializer, SessionApplicationStatePersistenceStrategy, SessionPersistedObjectAnalyzer, StrategyBuilder, StreamableResourceSource, StringInterner, SymbolBindingFactory, SymbolSource, TapestrySessionFactory, TemplateParser, ThreadLocale, ThunkCreator, TranslateBindingFactory, TranslatorAlternatesSource, TranslatorSource, TypeCoercer, URLEncoder, UnknownActivationContextHandler, UpdateListenerHub, ValidateBindingFactory, ValidationConstraintGenerator, ValidationDecoratorFactory, ValidatorMacro, ValueEncoderSource, ValueLabelProvider]
+
+  Stack trace:
+
+  - org.apache.tapestry5.ioc.internal.RegistryImpl.locateModuleForService(RegistryImpl.java:557)
+  - org.apache.tapestry5.ioc.internal.RegistryImpl.getService(RegistryImpl.java:522)
+  - org.apache.tapestry5.ioc.internal.ObjectLocatorImpl.getService(ObjectLocatorImpl.java:43)
+  - org.apache.tapestry5.internal.transform.InjectServiceWorker.transform(InjectServiceWorker.java:53)
+  - $ComponentClassTransformWorker2_781c794e4c91.transform(Unknown Source)
+  - $ComponentClassTransformWorker2_781c794e4c46.transform(Unknown Source)
+  - org.apache.tapestry5.internal.services.ComponentInstantiatorSourceImpl$3.run(ComponentInstantiatorSourceImpl.java:495)
+  - org.apache.tapestry5.ioc.internal.OperationTrackerImpl.run(OperationTrackerImpl.java:56)
+  - org.apache.tapestry5.ioc.internal.PerThreadOperationTracker.run(PerThreadOperationTracker.java:60)
+  - org.apache.tapestry5.ioc.internal.RegistryImpl.run(RegistryImpl.java:1286)
+  - org.apache.tapestry5.internal.services.ComponentInstantiatorSourceImpl.transform(ComponentInstantiatorSourceImpl.java:445)
+  - org.apache.tapestry5.internal.plastic.PlasticClassPool.loadAndTransformClass(PlasticClassPool.java:401)
+  - org.apache.tapestry5.internal.plastic.PlasticClassLoader.loadClass(PlasticClassLoader.java:59)
+  - java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:520)
+  - org.apache.tapestry5.internal.plastic.PlasticClassPool.getClassInstantiator(PlasticClassPool.java:667)
+  - org.apache.tapestry5.plastic.PlasticManager.getClassInstantiator(PlasticManager.java:187)
+  - org.apache.tapestry5.internal.services.ComponentInstantiatorSourceImpl$2.invoke(ComponentInstantiatorSourceImpl.java:401)
+  - org.apache.tapestry5.internal.services.ComponentInstantiatorSourceImpl$2.invoke(ComponentInstantiatorSourceImpl.java:368)
+  - org.apache.tapestry5.ioc.internal.OperationTrackerImpl.invoke(OperationTrackerImpl.java:82)
+  - org.apache.tapestry5.ioc.internal.PerThreadOperationTracker.invoke(PerThreadOperationTracker.java:72)
+  - org.apache.tapestry5.ioc.internal.RegistryImpl.invoke(RegistryImpl.java:1292)
+  - org.apache.tapestry5.internal.services.ComponentInstantiatorSourceImpl.createInstantiatorForClass(ComponentInstantiatorSourceImpl.java:366)
+  - java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1708)
+  - org.apache.tapestry5.internal.services.ComponentInstantiatorSourceImpl.getInstantiator(ComponentInstantiatorSourceImpl.java:358)
+  - $ComponentInstantiatorSource_781c794e4c42.getInstantiator(Unknown Source)
+  - org.apache.tapestry5.internal.services.ComponentModelSourceImpl.getModel(ComponentModelSourceImpl.java:34)
+  - org.apache.tapestry5.internal.services.ComponentModelSourceImpl.getPageModel(ComponentModelSourceImpl.java:39)
+  - $ComponentModelSource_781c794e4c7d.getPageModel(Unknown Source)
+  - org.apache.tapestry5.internal.services.MetaDataLocatorImpl$2.valueForKey(MetaDataLocatorImpl.java:109)
+  - org.apache.tapestry5.internal.services.MetaDataLocatorImpl.getSymbolExpandedValueFromCache(MetaDataLocatorImpl.java:124)
+  - org.apache.tapestry5.internal.services.MetaDataLocatorImpl.findMeta(MetaDataLocatorImpl.java:104)
+  - $MetaDataLocator_781c794e4c74.findMeta(Unknown Source)
+  - org.apache.tapestry5.internal.services.ComponentEventLinkEncoderImpl.isWhitelistOnlyAndNotValid(ComponentEventLinkEncoderImpl.java:517)
+  - org.apache.tapestry5.internal.services.ComponentEventLinkEncoderImpl.checkIfPage(ComponentEventLinkEncoderImpl.java:497)
+  - org.apache.tapestry5.internal.services.ComponentEventLinkEncoderImpl.decodePageRenderRequest(ComponentEventLinkEncoderImpl.java:443)
+  - org.apache.tapestry5.internal.services.linktransform.LinkTransformerInterceptor.decodePageRenderRequest(LinkTransformerInterceptor.java:68)
+  - $ComponentEventLinkEncoder_781c794e4c67.decodePageRenderRequest(Unknown Source)
+  - org.apache.tapestry5.internal.services.PageRenderDispatcher.dispatch(PageRenderDispatcher.java:57)
+  - $Dispatcher_781c794e4c68.dispatch(Unknown Source)
+  - $Dispatcher_781c794e4c5d.dispatch(Unknown Source)
+  - org.apache.tapestry5.http.modules.TapestryHttpModule$RequestHandlerTerminator.service(TapestryHttpModule.java:492)
+  - org.apache.tapestry5.internal.services.RequestErrorFilter.service(RequestErrorFilter.java:31)
+  - $RequestHandler_781c794e4c5e.service(Unknown Source)
+  - org.apache.tapestry5.modules.TapestryModule$2.service(TapestryModule.java:994)
+  - $RequestHandler_781c794e4c5e.service(Unknown Source)
+  - org.apache.tapestry5.modules.TapestryModule$1.service(TapestryModule.java:984)
+  - $RequestHandler_781c794e4c5e.service(Unknown Source)
+  - org.apache.tapestry5.internal.services.StaticFilesFilter.service(StaticFilesFilter.java:89)
+  - $RequestHandler_781c794e4c5e.service(Unknown Source)
+  - org.apache.tapestry5.internal.services.CheckForUpdatesFilter$2.invoke(CheckForUpdatesFilter.java:110)
+  - org.apache.tapestry5.internal.services.CheckForUpdatesFilter$2.invoke(CheckForUpdatesFilter.java:100)
+  - org.apache.tapestry5.ioc.internal.util.ConcurrentBarrier.withRead(ConcurrentBarrier.java:83)
+  - org.apache.tapestry5.internal.services.CheckForUpdatesFilter.service(CheckForUpdatesFilter.java:124)
+  - $RequestHandler_781c794e4c5e.service(Unknown Source)
+  - $RequestHandler_781c794e4c54.service(Unknown Source)
+  - org.apache.tapestry5.http.modules.TapestryHttpModule$HttpServletRequestHandlerTerminator.service(TapestryHttpModule.java:469)
+  - org.apache.tapestry5.internal.services.IgnoredPathsFilter.service(IgnoredPathsFilter.java:69)
+  - $HttpServletRequestFilter_781c794e4c53.service(Unknown Source)
+  - $HttpServletRequestHandler_781c794e4c56.service(Unknown Source)
+  - org.apache.tapestry5.http.internal.gzip.GZipFilter.service(GZipFilter.java:60)
+  - $HttpServletRequestHandler_781c794e4c56.service(Unknown Source)
+  - org.apache.tapestry5.http.modules.TapestryHttpModule$2.service(TapestryHttpModule.java:318)
+  - $HttpServletRequestHandler_781c794e4c56.service(Unknown Source)
+  - $HttpServletRequestHandler_781c794e4c4e.service(Unknown Source)
+  - org.apache.tapestry5.http.TapestryFilter.runFilter(TapestryFilter.java:178)
+  - org.apache.tapestry5.http.TapestryFilter.doFilter(TapestryFilter.java:225)
+  - org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:241)
+  - org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:208)
+  - org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:219)
+  - org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:110)
+  - org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+  - org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:165)
+  - org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:104)
+  - org.apache.catalina.valves.AccessLogValve.invoke(AccessLogValve.java:1025)
+  - org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:116)
+  - org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:451)
+  - org.apache.coyote.http11.AbstractHttp11Processor.process(AbstractHttp11Processor.java:1201)
+  - org.apache.coyote.AbstractProtocol$AbstractConnectionHandler.process(AbstractProtocol.java:654)
+  - org.apache.tomcat.util.net.JIoEndpoint$SocketProcessor.run(JIoEndpoint.java:317)
+  - java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+  - java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+  - org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+  - java.base/java.lang.Thread.run(Thread.java:833)
+
+REQUEST:
+
+Basic Information:
+
+                contextPath: /myApp
+                     method: GET
+                       path: /saveEmployee
+                     locale: en_US
+                 serverName: localhost
+                 remoteHost: 0:0:0:0:0:0:0:1
+
+Headers:
+
+                     accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+            accept-encoding: gzip, deflate, br, zstd
+            accept-language: en-US,en;q=0.9
+              cache-control: max-age=0
+                 connection: keep-alive
+                     cookie: JSESSIONID=905842B50D786581A7DF454F85A77269; Idea-90b70a96=42f267ec-0bdf-454f-9102-3f438e5adf6e
+                       host: localhost:8080
+                  sec-ch-ua: "Chromium";v="134", "Not:A-Brand";v="24", "Google Chrome";v="134"
+           sec-ch-ua-mobile: ?0
+         sec-ch-ua-platform: "macOS"
+             sec-fetch-dest: document
+             sec-fetch-mode: navigate
+             sec-fetch-site: none
+             sec-fetch-user: ?1
+  upgrade-insecure-requests: 1
+                 user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+
+SYSTEM INFORMATION:
+
+Memory:
+       93,790,768 bytes free
+      130,023,424 bytes total
+    4,294,967,296 bytes max
+
+24 Threads:
+                                     Reference Handler RUNNABLE, daemon, priority 10
+                                             Finalizer WAITING, daemon, priority 8
+                                     Signal Dispatcher RUNNABLE, daemon, priority 9
+                                   Notification Thread RUNNABLE, daemon, priority 9
+                                                  main WAITING
+                                              Thread-1 WAITING, daemon
+                                    Tomcat-startStop-1 TIMED_WAITING, daemon
+                                 localhost-startStop-1 TIMED_WAITING, daemon
+                               PostgreSQL-JDBC-Cleaner TIMED_WAITING, daemon
+                             Tapestry PeriodicExecutor TIMED_WAITING, daemon
+  ContainerBackgroundProcessor[StandardEngine[Tomcat]] TIMED_WAITING, daemon
+*                                 http-bio-8080-exec-1 RUNNABLE, daemon
+                                  http-bio-8080-exec-2 RUNNABLE, daemon
+                                  http-bio-8080-exec-3 WAITING, daemon
+                                  http-bio-8080-exec-4 WAITING, daemon
+                                  http-bio-8080-exec-5 WAITING, daemon
+                                  http-bio-8080-exec-6 WAITING, daemon
+                                  http-bio-8080-exec-7 WAITING, daemon
+                                  http-bio-8080-exec-8 WAITING, daemon
+                                  http-bio-8080-exec-9 WAITING, daemon
+                                 http-bio-8080-exec-10 WAITING, daemon
+                              http-bio-8080-Acceptor-0 RUNNABLE, daemon
+                            http-bio-8080-AsyncTimeout TIMED_WAITING, daemon
+                                        Common-Cleaner TIMED_WAITING, daemon, priority 8

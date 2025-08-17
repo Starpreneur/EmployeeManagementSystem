@@ -1,0 +1,133 @@
+/* Base Layout */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f9fb;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Header Section */
+.header-section {
+    background-color: #0099aa; /* turquoise */
+    color: white;
+    padding: 20px 30px;
+    border-bottom: 4px solid #007a88;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.header-section h2 {
+    margin: 0;
+    font-size: 28px;
+}
+
+/* Company Header Placeholder */
+.company-header {
+    float: right;
+}
+
+/* Form Card */
+.form-card {
+    background-color: #ffffff;
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Form Layout */
+.form-row {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* Input Styles */
+input.form-control {
+    padding: 10px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: border-color 0.3s ease;
+}
+
+input.form-control:focus {
+    outline: none;
+    border-color: #0099aa;
+}
+
+/* Submit Button */
+.btn {
+    background-color: #0099aa;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover,
+.btn:focus {
+    background-color: #007a88;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Table Section */
+.table-section {
+    margin-top: 30px;
+}
+
+/* Tapestry Grid Styling */
+table.table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #ccc;
+}
+
+table.table th,
+table.table td {
+    padding: 12px 16px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+table.table th {
+    background-color: #e0f7fa;
+    font-weight: bold;
+}
+
+table.table-striped tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .form-card {
+        padding: 20px;
+        margin: 30px 15px;
+    }
+
+    .form-group {
+        margin-bottom: 15px;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+}

@@ -1,0 +1,107 @@
+/* Base resets */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f5f8fa;
+    overflow: hidden;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header Section */
+.header-section {
+    background-color: #40e0d0; /* turquoise */
+    color: white;
+    padding: 20px;
+    height: 20vh; /* relative to viewport height */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+.header-section h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+/* Form Container */
+.form-card {
+     background-color: white;
+     position: relative;
+     z-index: 2;
+     margin: -60px auto 20px auto; /* negative top margin to overlap header */
+     padding: 30px;
+     width: 90%;
+     max-width: 800px;
+     border-radius: 16px;
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+     overflow-y: auto;
+     height: 75vh; /* make height relative to viewport */
+ }
+/* Make scrollable if form overflows */
+.form-card::-webkit-scrollbar {
+    width: 6px;
+}
+.form-card::-webkit-scrollbar-thumb {
+    background-color: #ccc;
+    border-radius: 3px;
+}
+
+/* Grid Layout */
+.form-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.form-group {
+    flex: 1 1 45%;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+input[type="text"],
+input[type="date"],
+select,
+textarea,
+.t-textfield,
+.t-datefield,
+.t-select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Button */
+.btn-primary {
+    background-color: #40e0d0;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #33c3b9;
+}

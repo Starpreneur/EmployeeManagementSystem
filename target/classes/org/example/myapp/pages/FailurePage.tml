@@ -1,0 +1,8 @@
+<html xmlns:t="http://tapestry.apache.org/schema/tapestry_5_4.xsd" lang="">
+<body>
+<h1>Wrong Password Entered</h1>
+<div style="text-align: right;">
+    <t:companyheader />
+</div>
+</body>
+</html>

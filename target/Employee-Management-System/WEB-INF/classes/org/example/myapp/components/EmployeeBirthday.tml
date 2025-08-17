@@ -1,0 +1,6 @@
+
+<t:container xmlns:t="http://tapestry.apache.org/schema/tapestry_5_4.xsd">
+<t:if test="isBirthDayToday" >
+<t:WishBanner gender="gender"></t:WishBanner>
+</t:if>
+</t:container>

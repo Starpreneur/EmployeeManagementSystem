@@ -1,0 +1,125 @@
+/* ===== Chatbot Widget CSS ===== */
+
+/* Chatbox wrapper card */
+.chatbox-card {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 320px;
+    max-height: 500px;
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    overflow: hidden;
+    z-index: 2000;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Messages area */
+.messages {
+    flex: 1;
+    padding: 15px;
+    max-height: 300px; /* or any height you prefer */
+    overflow-y: auto;
+    background: #f9f9f9;
+    border-bottom: 1px solid #e1e1e1;
+    scroll-behavior: smooth; /* smooth scrolling when new messages added */
+}
+
+/* Style for user and bot messages */
+.messages .user {
+    background: #0099aa;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 10px 10px 0 10px;
+    margin: 6px 0;
+    max-width: 75%;
+    align-self: flex-end;
+}
+
+.messages .bot {
+    background: #e6f5f7;
+    color: #004f4e;
+    padding: 8px 12px;
+    border-radius: 10px 10px 10px 0;
+    margin: 6px 0;
+    max-width: 75%;
+    align-self: flex-start;
+}
+
+/* Form section */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    background: #fff;
+}
+
+/* Label above input */
+.form-group label {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+/* Input field */
+.chat-input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+/* Send button */
+.chat-send {
+    background: #0099aa;
+    border: none;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    align-self: flex-end;
+}
+
+.chat-send:hover {
+    background: #007a88;
+}
+
+/* Hide the checkbox */
+.chatbox-toggle {
+    display: none;
+}
+
+/* Header bar for the chatbox */
+.chatbox-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 12px;
+    background: #0099aa;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Minimize icon */
+.chatbox-header .minimize-btn::after {
+    content: "";
+}
+
+/* When checkbox is checked, hide messages and input */
+.chatbox-toggle:checked ~ t\\:form .messages,
+.chatbox-toggle:checked ~ t\\:form .form-group {
+    display: none;
+}
+
+/* Optional: change minus to plus when minimized */
+.chatbox-toggle:checked + .chatbox-header .minimize-btn::after {
+    content: "+";
+}

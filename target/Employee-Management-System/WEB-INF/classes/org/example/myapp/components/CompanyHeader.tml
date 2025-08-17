@@ -1,0 +1,8 @@
+<html xmlns:t="http://tapestry.apache.org/schema/tapestry_5_4.xsd">
+<body>
+<div class="company-header">
+    <h1 class="company-name">${companyName}</h1>
+    <p class="company-address">${companyAddress}</p>
+</div>
+</body>
+</html>

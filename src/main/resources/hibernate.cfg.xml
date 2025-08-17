@@ -1,0 +1,39 @@
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+
+        <property name="connection.url">jdbc:postgresql://localhost:5432/ems_db</property> <!-- DB Name -->
+        <property name="connection.driver_class">org.postgresql.Driver</property> <!-- DB Driver -->
+        <property name="connection.username">postgres</property> <!-- DB User -->
+        <property name="connection.password">root</property> <!-- DB Password -->
+
+        <property name="dialect">org.hibernate.dialect.PostgreSQLDialect</property> <!-- DB Dialect -->
+        <property name="hbm2ddl.auto">update</property> <!-- create / create-drop / update -->
+
+        <property name="show_sql">true</property> <!-- Show SQL in console -->
+        <property name="format_sql">true</property> <!-- Show SQL formatted -->
+
+        <mapping class="org.example.myapp.entities.Employee"/>
+        <mapping class="org.example.myapp.entities.Role"/>
+        <mapping class="org.example.myapp.entities.Permission"/>
+        <mapping class="org.example.myapp.entities.EmployeePermissions"/>
+        <mapping class="org.example.myapp.entities.RolesAndPermissions"/>
+        <mapping class="org.example.myapp.entities.EmployeeImage"/>
+        <mapping class="org.example.myapp.entities.BankDetails"/>
+        <mapping class="org.example.myapp.entities.EmployeeBankDetails"/>
+        <mapping class="org.example.myapp.entities.LeaveType"/>
+        <mapping class="org.example.myapp.entities.LeaveBalance"/>
+        <mapping class="org.example.myapp.entities.LeaveApplication"/>
+        <mapping class="org.example.myapp.entities.LeaveActionHistory"/>
+        <mapping class="org.example.myapp.entities.CompanyEvent"/>
+        <mapping class="org.example.myapp.entities.EmployeeFeedBack"/>
+        <mapping class="org.example.myapp.entities.EmployeeDocuments"/>
+        <mapping class="org.example.myapp.entities.EmployeesHolidays"/>
+        <mapping class="org.example.myapp.entities.HolidayCalendarSaved"/>
+
+
+    </session-factory>
+</hibernate-configuration>

@@ -1,0 +1,54 @@
+<html xmlns:t="http://tapestry.apache.org/schema/tapestry_5_4.xsd">
+    <head>
+        <title>List of Leave Applications</title>
+    </head>
+    <body>
+        <div class="header-section">
+            <h2>Leave Applications</h2>
+            <div style="text-align: right;">
+                <t:companyheader/>
+            </div>
+        </div>
+
+        <div class="table-wrapper">
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>Employee Id</th>
+                        <th>Employee Name</th>
+                        <th>Leave Type</th>
+                        <th>Applied On</th>
+                        <th>From</th>
+                        <th>To</th>
+                        <th>Leaves asked</th>
+                        <th>Manager</th>
+                        <th>Status</th>
+                        <th>Reason</th>
+                    </tr>
+                </thead>
+                <tbody>
+                     <t:loop source="showLeaveApplicationsRq" value="leaveApplication">
+                         <tr>
+                             <td>${leaveApplication.employeeId}</td>
+                             <td>${leaveApplication.name}</td>
+                             <td>${leaveApplication.leaveType}</td>
+                             <td>${leaveApplication.appliedOn}</td>
+                             <td>${leaveApplication.from}</td>
+                             <td>${leaveApplication.to}</td>
+                             <td>${leaveApplication.numOfLeaves}</td>
+                             <td>${leaveApplication.manager}</td>
+                             <td>${leaveApplication.status}</td>
+                             <td>${leaveApplication.reason}</td>
+                         </tr>
+                     </t:loop>
+                </tbody>
+            </table>
+        </div>
+
+    <div>
+        <t:pagelink page="Login">
+            <button type="button" class="btn btn-primary">Go to Login</button>
+        </t:pagelink>
+    </div>
+    </body>
+</html>

@@ -1,0 +1,8 @@
+
+<t:container xmlns:t="http://tapestry.apache.org/schema/tapestry_5_4.xsd">
+    <t:zone t:id="promoteZone">
+        <t:eventlink t:id="promote" zone="promoteZone">Promote to Manager</t:eventlink>
+    </t:zone>
+</t:container>
+
+

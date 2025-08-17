@@ -1,0 +1,211 @@
+EXCEPTION STACK:
+
+
+        Exception: org.apache.tapestry5.runtime.ComponentEventException
+          Message: A component event handler method returned the value Block[Body of DownloadCalendar:calendarzone, at classpath:org/example/myapp/pages/DownloadCalendar.tml, line 13]. Return type org.apache.tapestry5.internal.structure.BlockImpl can not be handled.
+          context: org.apache.tapestry5.internal.EmptyEventContext@4eefd308
+        eventType: action
+         location: classpath:org/example/myapp/pages/DownloadCalendar.tml, line 16
+
+        Exception: org.apache.tapestry5.runtime.ComponentEventException
+          Message: A component event handler method returned the value Block[Body of DownloadCalendar:calendarzone, at classpath:org/example/myapp/pages/DownloadCalendar.tml, line 13]. Return type org.apache.tapestry5.internal.structure.BlockImpl can not be handled.
+          context: org.apache.tapestry5.internal.EmptyEventContext@4eefd308
+        eventType: success
+         location: classpath:org/example/myapp/pages/DownloadCalendar.tml, line 16
+
+        Exception: org.apache.tapestry5.ioc.internal.OperationException
+          Message: A component event handler method returned the value Block[Body of DownloadCalendar:calendarzone, at classpath:org/example/myapp/pages/DownloadCalendar.tml, line 13]. Return type org.apache.tapestry5.internal.structure.BlockImpl can not be handled.
+            trace: Handling traditional 'action' component event request for DownloadCalendar:calendarform.
+                   Triggering event 'action' on DownloadCalendar:calendarform
+                   Triggering event 'success' on DownloadCalendar:calendarform
+                   Handling result from method org.example.myapp.pages.DownloadCalendar.onSuccessFromCalendarForm().
+
+        Exception: org.apache.tapestry5.commons.util.UnknownValueException
+          Message: A component event handler method returned the value Block[Body of DownloadCalendar:calendarzone, at classpath:org/example/myapp/pages/DownloadCalendar.tml, line 13]. Return type org.apache.tapestry5.internal.structure.BlockImpl can not be handled.
+  availableValues: AvailableValues[Configured return types: java.lang.Class, java.lang.String, java.net.URL, org.apache.tapestry5.StreamResponse, org.apache.tapestry5.http.Link, org.apache.tapestry5.json.JSONArray, org.apache.tapestry5.json.JSONObject, org.apache.tapestry5.runtime.Component, org.apache.tapestry5.services.HttpError, org.apache.tapestry5.services.HttpStatus, org.apache.tapestry5.services.StreamPageContent]
+
+  Stack trace:
+
+  - org.apache.tapestry5.internal.services.ObjectComponentEventResultProcessor.processResultValue(ObjectComponentEventResultProcessor.java:55)
+  - $ComponentEventResultProcessor_1a57d7f308291.processResultValue(Unknown Source)
+  - $ComponentEventResultProcessor_1a57d7f3081d6.processResultValue(Unknown Source)
+  - org.apache.tapestry5.internal.services.ComponentResultProcessorWrapper.handleResult(ComponentResultProcessorWrapper.java:51)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl$6.handleResult(ComponentPageElementImpl.java:1081)
+  - org.apache.tapestry5.internal.services.EventImpl$1.invoke(EventImpl.java:89)
+  - org.apache.tapestry5.internal.services.EventImpl$1.invoke(EventImpl.java:86)
+  - org.apache.tapestry5.ioc.internal.OperationTrackerImpl.invoke(OperationTrackerImpl.java:82)
+  - org.apache.tapestry5.ioc.internal.PerThreadOperationTracker.invoke(PerThreadOperationTracker.java:72)
+  - org.apache.tapestry5.ioc.internal.RegistryImpl.invoke(RegistryImpl.java:1292)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementResourcesImpl.invoke(ComponentPageElementResourcesImpl.java:158)
+  - org.apache.tapestry5.internal.services.EventImpl.storeResult(EventImpl.java:85)
+  - org.example.myapp.pages.DownloadCalendar.dispatchComponentEvent(DownloadCalendar.java)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl.dispatchEvent(ComponentPageElementImpl.java:924)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl.processEventTriggering(ComponentPageElementImpl.java:1109)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl.access$3100(ComponentPageElementImpl.java:58)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl$5.invoke(ComponentPageElementImpl.java:1054)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl$5.invoke(ComponentPageElementImpl.java:1051)
+  - org.apache.tapestry5.ioc.internal.OperationTrackerImpl.invoke(OperationTrackerImpl.java:82)
+  - org.apache.tapestry5.ioc.internal.PerThreadOperationTracker.invoke(PerThreadOperationTracker.java:72)
+  - org.apache.tapestry5.ioc.internal.RegistryImpl.invoke(RegistryImpl.java:1292)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementResourcesImpl.invoke(ComponentPageElementResourcesImpl.java:158)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl.triggerContextEvent(ComponentPageElementImpl.java:1050)
+  - org.apache.tapestry5.internal.structure.InternalComponentResourcesImpl.triggerContextEvent(InternalComponentResourcesImpl.java:289)
+  - org.apache.tapestry5.corelib.components.Form.onAction(Form.java:571)
+  - org.apache.tapestry5.corelib.components.Form.dispatchComponentEvent(Form.java)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl.dispatchEvent(ComponentPageElementImpl.java:924)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl.processEventTriggering(ComponentPageElementImpl.java:1109)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl.access$3100(ComponentPageElementImpl.java:58)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl$5.invoke(ComponentPageElementImpl.java:1054)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl$5.invoke(ComponentPageElementImpl.java:1051)
+  - org.apache.tapestry5.ioc.internal.OperationTrackerImpl.invoke(OperationTrackerImpl.java:82)
+  - org.apache.tapestry5.ioc.internal.PerThreadOperationTracker.invoke(PerThreadOperationTracker.java:72)
+  - org.apache.tapestry5.ioc.internal.RegistryImpl.invoke(RegistryImpl.java:1292)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementResourcesImpl.invoke(ComponentPageElementResourcesImpl.java:158)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl.triggerContextEvent(ComponentPageElementImpl.java:1050)
+  - org.apache.tapestry5.internal.services.ComponentEventRequestHandlerImpl.handle(ComponentEventRequestHandlerImpl.java:79)
+  - org.apache.tapestry5.internal.services.AjaxFilter.handle(AjaxFilter.java:47)
+  - $ComponentEventRequestHandler_1a57d7f30828d.handle(Unknown Source)
+  - org.apache.tapestry5.upload.internal.services.UploadExceptionFilter.handle(UploadExceptionFilter.java:82)
+  - $ComponentEventRequestHandler_1a57d7f30828d.handle(Unknown Source)
+  - org.apache.tapestry5.modules.TapestryModule$36.handle(TapestryModule.java:2283)
+  - $ComponentEventRequestHandler_1a57d7f30828d.handle(Unknown Source)
+  - $ComponentEventRequestHandler_1a57d7f3081d2.handle(Unknown Source)
+  - org.apache.tapestry5.internal.services.ComponentRequestHandlerTerminator.handleComponentEvent(ComponentRequestHandlerTerminator.java:49)
+  - org.apache.tapestry5.internal.services.DeferredResponseRenderer.handleComponentEvent(DeferredResponseRenderer.java:50)
+  - $ComponentRequestHandler_1a57d7f3081d4.handleComponentEvent(Unknown Source)
+  - org.apache.tapestry5.services.InitializeActivePageName.handleComponentEvent(InitializeActivePageName.java:41)
+  - $ComponentRequestHandler_1a57d7f3081d4.handleComponentEvent(Unknown Source)
+  - org.apache.tapestry5.internal.services.RequestOperationTracker$1.perform(RequestOperationTracker.java:60)
+  - org.apache.tapestry5.internal.services.RequestOperationTracker$1.perform(RequestOperationTracker.java:57)
+  - org.apache.tapestry5.ioc.internal.OperationTrackerImpl.perform(OperationTrackerImpl.java:110)
+  - org.apache.tapestry5.ioc.internal.PerThreadOperationTracker.perform(PerThreadOperationTracker.java:84)
+  - org.apache.tapestry5.ioc.internal.RegistryImpl.perform(RegistryImpl.java:1298)
+  - org.apache.tapestry5.internal.services.RequestOperationTracker.handleComponentEvent(RequestOperationTracker.java:52)
+  - $ComponentRequestHandler_1a57d7f3081d4.handleComponentEvent(Unknown Source)
+  - $ComponentRequestHandler_1a57d7f30819c.handleComponentEvent(Unknown Source)
+  - org.apache.tapestry5.internal.services.ComponentEventDispatcher.dispatch(ComponentEventDispatcher.java:54)
+  - $Dispatcher_1a57d7f30819e.dispatch(Unknown Source)
+  - $Dispatcher_1a57d7f308193.dispatch(Unknown Source)
+  - org.apache.tapestry5.http.modules.TapestryHttpModule$RequestHandlerTerminator.service(TapestryHttpModule.java:492)
+  - org.apache.tapestry5.internal.services.RequestErrorFilter.service(RequestErrorFilter.java:31)
+  - $RequestHandler_1a57d7f308194.service(Unknown Source)
+  - org.apache.tapestry5.modules.TapestryModule$2.service(TapestryModule.java:994)
+  - $RequestHandler_1a57d7f308194.service(Unknown Source)
+  - org.apache.tapestry5.modules.TapestryModule$1.service(TapestryModule.java:984)
+  - $RequestHandler_1a57d7f308194.service(Unknown Source)
+  - org.apache.tapestry5.internal.services.StaticFilesFilter.service(StaticFilesFilter.java:89)
+  - $RequestHandler_1a57d7f308194.service(Unknown Source)
+  - org.apache.tapestry5.internal.services.CheckForUpdatesFilter$2.invoke(CheckForUpdatesFilter.java:110)
+  - org.apache.tapestry5.internal.services.CheckForUpdatesFilter$2.invoke(CheckForUpdatesFilter.java:100)
+  - org.apache.tapestry5.ioc.internal.util.ConcurrentBarrier.withRead(ConcurrentBarrier.java:83)
+  - org.apache.tapestry5.internal.services.CheckForUpdatesFilter.service(CheckForUpdatesFilter.java:124)
+  - $RequestHandler_1a57d7f308194.service(Unknown Source)
+  - $RequestHandler_1a57d7f30818a.service(Unknown Source)
+  - org.apache.tapestry5.http.modules.TapestryHttpModule$HttpServletRequestHandlerTerminator.service(TapestryHttpModule.java:469)
+  - org.apache.tapestry5.upload.internal.services.MultipartServletRequestFilter.service(MultipartServletRequestFilter.java:45)
+  - $HttpServletRequestHandler_1a57d7f30818c.service(Unknown Source)
+  - org.apache.tapestry5.internal.services.IgnoredPathsFilter.service(IgnoredPathsFilter.java:69)
+  - $HttpServletRequestFilter_1a57d7f308188.service(Unknown Source)
+  - $HttpServletRequestHandler_1a57d7f30818c.service(Unknown Source)
+  - org.apache.tapestry5.http.internal.gzip.GZipFilter.service(GZipFilter.java:60)
+  - $HttpServletRequestHandler_1a57d7f30818c.service(Unknown Source)
+  - org.apache.tapestry5.http.modules.TapestryHttpModule$2.service(TapestryHttpModule.java:318)
+  - $HttpServletRequestHandler_1a57d7f30818c.service(Unknown Source)
+  - $HttpServletRequestHandler_1a57d7f308183.service(Unknown Source)
+  - org.apache.tapestry5.http.TapestryFilter.runFilter(TapestryFilter.java:178)
+  - org.apache.tapestry5.http.TapestryFilter.doFilter(TapestryFilter.java:225)
+  - org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:241)
+  - org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:208)
+  - org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:219)
+  - org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:110)
+  - org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+  - org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:165)
+  - org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:104)
+  - org.apache.catalina.valves.AccessLogValve.invoke(AccessLogValve.java:1025)
+  - org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:116)
+  - org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:451)
+  - org.apache.coyote.http11.AbstractHttp11Processor.process(AbstractHttp11Processor.java:1201)
+  - org.apache.coyote.AbstractProtocol$AbstractConnectionHandler.process(AbstractProtocol.java:654)
+  - org.apache.tomcat.util.net.JIoEndpoint$SocketProcessor.run(JIoEndpoint.java:317)
+  - java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+  - java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+  - org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+  - java.base/java.lang.Thread.run(Thread.java:833)
+
+REQUEST:
+
+Basic Information:
+
+                contextPath: /myApp
+                      flags: requestedSessionIdValid
+                     method: POST
+                       path: /downloadcalendar.calendarform
+                     locale: en_US
+                 serverName: localhost
+                 remoteHost: 0:0:0:0:0:0:0:1
+
+Headers:
+
+                     accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+            accept-encoding: gzip, deflate, br, zstd
+            accept-language: en-US,en;q=0.9
+              cache-control: max-age=0
+                 connection: keep-alive
+             content-length: 520
+               content-type: application/x-www-form-urlencoded
+                     cookie: JSESSIONID=605086D7E28C59FFA61440A7D6E4AE7C; Idea-90b70a96=42f267ec-0bdf-454f-9102-3f438e5adf6e
+                       host: localhost:8085
+                     origin: http://localhost:8085
+                    referer: http://localhost:8085/myApp/downloadcalendar
+                  sec-ch-ua: "Google Chrome";v="137", "Chromium";v="137", "Not/A)Brand";v="24"
+           sec-ch-ua-mobile: ?0
+         sec-ch-ua-platform: "macOS"
+             sec-fetch-dest: document
+             sec-fetch-mode: navigate
+             sec-fetch-site: same-origin
+             sec-fetch-user: ?1
+  upgrade-insecure-requests: 1
+                 user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+
+Parameters:
+                   submit_0: Download
+                 t:formdata: aOWqe0LUK1xV0TkRzJI0+sTv9PQ=:H4sIAAAAAAAA/1vzloG1XJZByiW/PC8nPzHFOTEnNS8lsciqJLWiJC0zNSeFobiIwTS/KF0vsSAxOSNVrySxILW4pKjSVC85vyg1JzNJLymxOFXPMQkomJhc4gbSoxKcWlJaoBp6mPuh6PE/TAyMPgzcyfl5JUX5OX6JuaklDEI+WYllifo5iXnp+sElRZl56dYVBSUMnHBbCbvJkVQ3BRTlJ6cWFweXJuVmFhdn5ucdXpdikvZt3jkmBoaKgnIpBnEMC4tBaktAtjngtS05P7cgPy81r6RYD2x8CaZlM4M/SW7d0uLMxMDkw8CRnJMJVO2ZUshQBw6c1JzUXKAAKHDAQqDA4IDYHm+AxAQAjVMMrK8BAAA=
+                   t:submit: ["submit_0","submit_0"]
+                  textfield: 2025
+
+SESSION:
+
+        sso:org.apache.tapestry5.alerts.AlertStorage: org.apache.tapestry5.alerts.AlertStorage@433fa451
+  state:DownloadCalendar:grid:defaultPaginationModel: GridPaginationModelImpl[currentPage=null, sortColumnId=null, sortAscending=null]
+
+SYSTEM INFORMATION:
+
+Memory:
+       34,686,064 bytes free
+      136,314,880 bytes total
+    4,294,967,296 bytes max
+
+23 Threads:
+                                     Reference Handler RUNNABLE, daemon, priority 10
+                                             Finalizer WAITING, daemon, priority 8
+                                     Signal Dispatcher RUNNABLE, daemon, priority 9
+                                   Notification Thread RUNNABLE, daemon, priority 9
+                                                  main WAITING
+                               IntelliJ Suspend Helper TIMED_WAITING, daemon
+                                              Thread-1 WAITING, daemon
+                               PostgreSQL-JDBC-Cleaner TIMED_WAITING, daemon
+                             Tapestry PeriodicExecutor TIMED_WAITING, daemon
+  ContainerBackgroundProcessor[StandardEngine[Tomcat]] TIMED_WAITING, daemon
+                                  http-bio-8085-exec-1 WAITING, daemon
+                                  http-bio-8085-exec-2 WAITING, daemon
+                                  http-bio-8085-exec-3 WAITING, daemon
+                                  http-bio-8085-exec-4 WAITING, daemon
+                                  http-bio-8085-exec-5 WAITING, daemon
+*                                 http-bio-8085-exec-6 RUNNABLE, daemon
+                                  http-bio-8085-exec-7 WAITING, daemon
+                                  http-bio-8085-exec-8 WAITING, daemon
+                                  http-bio-8085-exec-9 WAITING, daemon
+                                 http-bio-8085-exec-10 WAITING, daemon
+                              http-bio-8085-Acceptor-0 RUNNABLE, daemon
+                            http-bio-8085-AsyncTimeout TIMED_WAITING, daemon
+                                        Common-Cleaner TIMED_WAITING, daemon, priority 8

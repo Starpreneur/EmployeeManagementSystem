@@ -1,0 +1,207 @@
+EXCEPTION STACK:
+
+
+          Exception: org.apache.tapestry5.runtime.ComponentEventException
+            Message: Could not open Hibernate Session for transaction; nested exception is java.lang.NoSuchMethodError: 'org.hibernate.engine.jdbc.spi.JdbcCoordinator org.hibernate.engine.spi.SessionImplementor.getJdbcCoordinator()'
+            context: org.apache.tapestry5.internal.EmptyEventContext@61b3fa11
+          eventType: action
+           location: classpath:org/example/myapp/pages/Login.tml, line 2
+
+          Exception: org.apache.tapestry5.ioc.internal.OperationException
+            Message: Could not open Hibernate Session for transaction; nested exception is java.lang.NoSuchMethodError: 'org.hibernate.engine.jdbc.spi.JdbcCoordinator org.hibernate.engine.spi.SessionImplementor.getJdbcCoordinator()'
+           location: classpath:org/example/myapp/pages/Login.tml, line 2
+              trace: Handling traditional 'action' component event request for Login:login.
+                     Triggering event 'action' on Login:login
+                     Triggering event 'success' on Login:login
+
+          Exception: org.apache.tapestry5.runtime.ComponentEventException
+            Message: Could not open Hibernate Session for transaction; nested exception is java.lang.NoSuchMethodError: 'org.hibernate.engine.jdbc.spi.JdbcCoordinator org.hibernate.engine.spi.SessionImplementor.getJdbcCoordinator()'
+            context: org.apache.tapestry5.internal.EmptyEventContext@61b3fa11
+          eventType: success
+           location: classpath:org/example/myapp/pages/Login.tml, line 2
+
+          Exception: org.springframework.transaction.CannotCreateTransactionException
+            Message: Could not open Hibernate Session for transaction; nested exception is java.lang.NoSuchMethodError: 'org.hibernate.engine.jdbc.spi.JdbcCoordinator org.hibernate.engine.spi.SessionImplementor.getJdbcCoordinator()'
+  mostSpecificCause: java.lang.NoSuchMethodError: 'org.hibernate.engine.jdbc.spi.JdbcCoordinator org.hibernate.engine.spi.SessionImplementor.getJdbcCoordinator()'
+          rootCause: java.lang.NoSuchMethodError: 'org.hibernate.engine.jdbc.spi.JdbcCoordinator org.hibernate.engine.spi.SessionImplementor.getJdbcCoordinator()'
+
+          Exception: java.lang.NoSuchMethodError
+            Message: 'org.hibernate.engine.jdbc.spi.JdbcCoordinator org.hibernate.engine.spi.SessionImplementor.getJdbcCoordinator()'
+
+  Stack trace:
+
+  - org.springframework.orm.hibernate5.HibernateTransactionManager.isSameConnectionForEntireSession(HibernateTransactionManager.java:726)
+  - org.springframework.orm.hibernate5.HibernateTransactionManager.doBegin(HibernateTransactionManager.java:443)
+  - org.springframework.transaction.support.AbstractPlatformTransactionManager.getTransaction(AbstractPlatformTransactionManager.java:373)
+  - org.springframework.transaction.interceptor.TransactionAspectSupport.createTransactionIfNecessary(TransactionAspectSupport.java:430)
+  - org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:276)
+  - org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:96)
+  - org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+  - org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:213)
+  - jdk.proxy4/jdk.proxy4.$Proxy71.authenticate(Unknown Source)
+  - org.example.myapp.pages.Login.onSuccessFromLogin(Login.java:25)
+  - org.example.myapp.pages.Login.dispatchComponentEvent(Login.java)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl.dispatchEvent(ComponentPageElementImpl.java:924)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl.processEventTriggering(ComponentPageElementImpl.java:1109)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl.access$3100(ComponentPageElementImpl.java:58)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl$5.invoke(ComponentPageElementImpl.java:1054)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl$5.invoke(ComponentPageElementImpl.java:1051)
+  - org.apache.tapestry5.ioc.internal.OperationTrackerImpl.invoke(OperationTrackerImpl.java:82)
+  - org.apache.tapestry5.ioc.internal.PerThreadOperationTracker.invoke(PerThreadOperationTracker.java:72)
+  - org.apache.tapestry5.ioc.internal.RegistryImpl.invoke(RegistryImpl.java:1292)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementResourcesImpl.invoke(ComponentPageElementResourcesImpl.java:158)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl.triggerContextEvent(ComponentPageElementImpl.java:1050)
+  - org.apache.tapestry5.internal.structure.InternalComponentResourcesImpl.triggerContextEvent(InternalComponentResourcesImpl.java:289)
+  - org.apache.tapestry5.corelib.components.Form.onAction(Form.java:571)
+  - org.apache.tapestry5.corelib.components.Form.dispatchComponentEvent(Form.java)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl.dispatchEvent(ComponentPageElementImpl.java:924)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl.processEventTriggering(ComponentPageElementImpl.java:1109)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl.access$3100(ComponentPageElementImpl.java:58)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl$5.invoke(ComponentPageElementImpl.java:1054)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl$5.invoke(ComponentPageElementImpl.java:1051)
+  - org.apache.tapestry5.ioc.internal.OperationTrackerImpl.invoke(OperationTrackerImpl.java:82)
+  - org.apache.tapestry5.ioc.internal.PerThreadOperationTracker.invoke(PerThreadOperationTracker.java:72)
+  - org.apache.tapestry5.ioc.internal.RegistryImpl.invoke(RegistryImpl.java:1292)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementResourcesImpl.invoke(ComponentPageElementResourcesImpl.java:158)
+  - org.apache.tapestry5.internal.structure.ComponentPageElementImpl.triggerContextEvent(ComponentPageElementImpl.java:1050)
+  - org.apache.tapestry5.internal.services.ComponentEventRequestHandlerImpl.handle(ComponentEventRequestHandlerImpl.java:79)
+  - org.apache.tapestry5.internal.services.AjaxFilter.handle(AjaxFilter.java:47)
+  - $ComponentEventRequestHandler_7def7dd25b30.handle(Unknown Source)
+  - org.apache.tapestry5.modules.TapestryModule$36.handle(TapestryModule.java:2283)
+  - $ComponentEventRequestHandler_7def7dd25b30.handle(Unknown Source)
+  - $ComponentEventRequestHandler_7def7dd25ac7.handle(Unknown Source)
+  - org.apache.tapestry5.internal.services.ComponentRequestHandlerTerminator.handleComponentEvent(ComponentRequestHandlerTerminator.java:49)
+  - org.apache.tapestry5.internal.services.DeferredResponseRenderer.handleComponentEvent(DeferredResponseRenderer.java:50)
+  - $ComponentRequestHandler_7def7dd25ac9.handleComponentEvent(Unknown Source)
+  - org.apache.tapestry5.services.InitializeActivePageName.handleComponentEvent(InitializeActivePageName.java:41)
+  - $ComponentRequestHandler_7def7dd25ac9.handleComponentEvent(Unknown Source)
+  - org.apache.tapestry5.internal.services.RequestOperationTracker$1.perform(RequestOperationTracker.java:60)
+  - org.apache.tapestry5.internal.services.RequestOperationTracker$1.perform(RequestOperationTracker.java:57)
+  - org.apache.tapestry5.ioc.internal.OperationTrackerImpl.perform(OperationTrackerImpl.java:110)
+  - org.apache.tapestry5.ioc.internal.PerThreadOperationTracker.perform(PerThreadOperationTracker.java:84)
+  - org.apache.tapestry5.ioc.internal.RegistryImpl.perform(RegistryImpl.java:1298)
+  - org.apache.tapestry5.internal.services.RequestOperationTracker.handleComponentEvent(RequestOperationTracker.java:52)
+  - $ComponentRequestHandler_7def7dd25ac9.handleComponentEvent(Unknown Source)
+  - $ComponentRequestHandler_7def7dd25a95.handleComponentEvent(Unknown Source)
+  - org.apache.tapestry5.internal.services.ComponentEventDispatcher.dispatch(ComponentEventDispatcher.java:54)
+  - $Dispatcher_7def7dd25a97.dispatch(Unknown Source)
+  - $Dispatcher_7def7dd25a8c.dispatch(Unknown Source)
+  - org.apache.tapestry5.http.modules.TapestryHttpModule$RequestHandlerTerminator.service(TapestryHttpModule.java:492)
+  - org.apache.tapestry5.internal.services.RequestErrorFilter.service(RequestErrorFilter.java:31)
+  - $RequestHandler_7def7dd25a8d.service(Unknown Source)
+  - org.apache.tapestry5.modules.TapestryModule$2.service(TapestryModule.java:994)
+  - $RequestHandler_7def7dd25a8d.service(Unknown Source)
+  - org.apache.tapestry5.modules.TapestryModule$1.service(TapestryModule.java:984)
+  - $RequestHandler_7def7dd25a8d.service(Unknown Source)
+  - org.apache.tapestry5.internal.services.StaticFilesFilter.service(StaticFilesFilter.java:89)
+  - $RequestHandler_7def7dd25a8d.service(Unknown Source)
+  - org.apache.tapestry5.internal.services.CheckForUpdatesFilter$2.invoke(CheckForUpdatesFilter.java:110)
+  - org.apache.tapestry5.internal.services.CheckForUpdatesFilter$2.invoke(CheckForUpdatesFilter.java:100)
+  - org.apache.tapestry5.ioc.internal.util.ConcurrentBarrier.withRead(ConcurrentBarrier.java:83)
+  - org.apache.tapestry5.internal.services.CheckForUpdatesFilter.service(CheckForUpdatesFilter.java:124)
+  - $RequestHandler_7def7dd25a8d.service(Unknown Source)
+  - $RequestHandler_7def7dd25a83.service(Unknown Source)
+  - org.apache.tapestry5.http.modules.TapestryHttpModule$HttpServletRequestHandlerTerminator.service(TapestryHttpModule.java:469)
+  - org.apache.tapestry5.internal.services.IgnoredPathsFilter.service(IgnoredPathsFilter.java:69)
+  - $HttpServletRequestFilter_7def7dd25a82.service(Unknown Source)
+  - $HttpServletRequestHandler_7def7dd25a85.service(Unknown Source)
+  - org.apache.tapestry5.http.internal.gzip.GZipFilter.service(GZipFilter.java:60)
+  - $HttpServletRequestHandler_7def7dd25a85.service(Unknown Source)
+  - org.apache.tapestry5.http.modules.TapestryHttpModule$2.service(TapestryHttpModule.java:318)
+  - $HttpServletRequestHandler_7def7dd25a85.service(Unknown Source)
+  - $HttpServletRequestHandler_7def7dd25a7d.service(Unknown Source)
+  - org.apache.tapestry5.http.TapestryFilter.runFilter(TapestryFilter.java:178)
+  - org.apache.tapestry5.http.TapestryFilter.doFilter(TapestryFilter.java:225)
+  - org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:241)
+  - org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:208)
+  - org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:219)
+  - org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:110)
+  - org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+  - org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:165)
+  - org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:104)
+  - org.apache.catalina.valves.AccessLogValve.invoke(AccessLogValve.java:1025)
+  - org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:116)
+  - org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:451)
+  - org.apache.coyote.http11.AbstractHttp11Processor.process(AbstractHttp11Processor.java:1201)
+  - org.apache.coyote.AbstractProtocol$AbstractConnectionHandler.process(AbstractProtocol.java:654)
+  - org.apache.tomcat.util.net.JIoEndpoint$SocketProcessor.run(JIoEndpoint.java:319)
+  - java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+  - java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+  - org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+  - java.base/java.lang.Thread.run(Thread.java:833)
+
+REQUEST:
+
+Basic Information:
+
+                contextPath: /myApp
+                      flags: requestedSessionIdValid
+                     method: POST
+                       path: /login.login
+                     locale: en_US
+                 serverName: localhost
+                 remoteHost: 0:0:0:0:0:0:0:1
+
+Headers:
+
+                     accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+            accept-encoding: gzip, deflate, br, zstd
+            accept-language: en-US,en;q=0.9
+              cache-control: max-age=0
+                 connection: keep-alive
+             content-length: 579
+               content-type: application/x-www-form-urlencoded
+                     cookie: JSESSIONID=2409CCA9384672681ED7EEFC4F33DD4C; Idea-90b70a96=42f267ec-0bdf-454f-9102-3f438e5adf6e
+                       host: localhost:8080
+                     origin: http://localhost:8080
+                    referer: http://localhost:8080/myApp/login
+                  sec-ch-ua: "Chromium";v="134", "Not:A-Brand";v="24", "Google Chrome";v="134"
+           sec-ch-ua-mobile: ?0
+         sec-ch-ua-platform: "macOS"
+             sec-fetch-dest: document
+             sec-fetch-mode: navigate
+             sec-fetch-site: same-origin
+             sec-fetch-user: ?1
+  upgrade-insecure-requests: 1
+                 user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+
+Parameters:
+                      email: sidhartha@gmail.com
+                   password: sidd@1234
+                   submit_0: sign in
+                 t:formdata: ToIB9Pp5Fb1v2ODqYQBRFY4x6ME=:H4sIAAAAAAAA/5WQsUrEQBRFn4FAILKiYGGv7ayF22jjIghCECFYy2QyxpHJzDjvrVkbK3/Cxi8QK/2CLez8Bz/AxsLKwkyCILgIdo/D5d3DvX+DuBlAmtlKmW1Zc6UBPYysrxh3XJxJRtxJJH81YsJ6qVXBCo6SjYsWckH7SupyPZc0cRvHs/R19fkzgoUMUmENeasPeS0JVrJzfsmHmptqmJNXptqZOoK4a5wjMP6vwJG3QiLmk6JWiMqa2UO5dfpx9xIBTF2zDIO+wXHExvoS8AKuAQiSbzInEyJxswSLPcfwnILe7p96wtbOGmkIWedDv+1u8/e1p8ebvQiiDBKhVZs+KENfmE5qWbcgTNehMFXSt59s/ji/AGx9c+y+AQAA
+                   t:submit: ["submit_0","submit_0"]
+
+SESSION:
+
+  sso:org.apache.tapestry5.alerts.AlertStorage: org.apache.tapestry5.alerts.AlertStorage@7247cf1b
+
+SYSTEM INFORMATION:
+
+Memory:
+       72,814,736 bytes free
+      125,829,120 bytes total
+    4,294,967,296 bytes max
+
+21 Threads:
+                                     Reference Handler RUNNABLE, daemon, priority 10
+                                             Finalizer WAITING, daemon, priority 8
+                                     Signal Dispatcher RUNNABLE, daemon, priority 9
+                                   Notification Thread RUNNABLE, daemon, priority 9
+                                                  main WAITING
+                                              Thread-1 WAITING, daemon
+                             Tapestry PeriodicExecutor TIMED_WAITING, daemon
+  ContainerBackgroundProcessor[StandardEngine[Tomcat]] TIMED_WAITING, daemon
+*                                 http-bio-8080-exec-1 RUNNABLE, daemon
+                                  http-bio-8080-exec-2 RUNNABLE, daemon
+                                  http-bio-8080-exec-3 WAITING, daemon
+                                  http-bio-8080-exec-4 WAITING, daemon
+                                  http-bio-8080-exec-5 RUNNABLE, daemon
+                                  http-bio-8080-exec-6 WAITING, daemon
+                                  http-bio-8080-exec-7 WAITING, daemon
+                                  http-bio-8080-exec-8 WAITING, daemon
+                                  http-bio-8080-exec-9 WAITING, daemon
+                                 http-bio-8080-exec-10 WAITING, daemon
+                              http-bio-8080-Acceptor-0 RUNNABLE, daemon
+                            http-bio-8080-AsyncTimeout TIMED_WAITING, daemon
+                                        Common-Cleaner TIMED_WAITING, daemon, priority 8

@@ -1,0 +1,35 @@
+<html xmlns:t="http://tapestry.apache.org/schema/tapestry_5_4.xsd">
+<head>
+    <title>Edit Employee</title>
+</head>
+<body>
+<h2>Edit Employee</h2>
+
+<div class="form-card">
+<t:form t:id="EditEmployeeForm" >
+     <div class="form-group">
+         <label>Name : </label>
+         <t:textfield t:id ="employeeName" value="employeeName"></t:textfield>
+     </div>
+    <div class="form-group">
+        <label>Email : </label>
+        <t:textfield t:id="email" value="email"></t:textfield>
+    </div>
+    <div class="form-group">
+        <lable>Age : </lable>
+        <t:textfield t:id="age" value="age"></t:textfield>
+    </div>
+    <div class="form-group">
+        <t:if test="isAdmin">
+        <lable>Role : </lable>
+        <t:textfield t:id="employeeRole" value="employeeRole"></t:textfield>
+         <label>Designation : </label>
+         <t:textField t:id="designation" value="designation"></t:textField>
+        </t:if>
+    </div>
+
+    <button type="submit" class="btn btn-success">Save Changes</button>
+</t:form>
+</div>
+</body>
+</html>

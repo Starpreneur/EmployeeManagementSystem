@@ -1,0 +1,28 @@
+.company-header {
+    background: linear-gradient(to right, #00b3b3, #40e0d0); /* Turquoise gradient */
+    color: white;
+    padding: 12px 20px;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 280px;
+    text-align: right;
+    border-bottom-left-radius: 14px;
+    box-shadow: -4px 4px 12px rgba(0, 0, 0, 0.2);
+    font-family: 'Segoe UI', sans-serif;
+    z-index: 1000;
+}
+
+.company-name {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.company-address {
+    margin: 4px 0 0;
+    font-size: 14px;
+    font-weight: 400;
+    opacity: 0.9;
+}

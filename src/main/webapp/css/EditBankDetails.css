@@ -1,0 +1,69 @@
+/* Body with background split */
+body {
+    margin: 0;
+    font-family: sans-serif;
+    height: 100vh;
+    background: linear-gradient(to bottom, turquoise 20%, white 20%);
+    overflow-y: auto;
+}
+
+/* Center the form card */
+.form-card {
+    max-width: 600px;
+    margin: 40px auto;
+    background: white;
+    padding: 2rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Layout for form inputs */
+.form-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Responsive input field spacing */
+input.form-control {
+    padding: 0.5rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* Header alignment */
+.header-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: transparent;
+    position: relative;
+    z-index: 2;
+}
+
+/* Submit button */
+.btn-primary {
+    padding: 0.75rem 2rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    background-color: #20B2AA;
+    color: white;
+    cursor: pointer;
+}

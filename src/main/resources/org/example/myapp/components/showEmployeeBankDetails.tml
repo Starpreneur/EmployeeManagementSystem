@@ -1,0 +1,33 @@
+
+
+<t:container t:xmlns="" xmlns:t="http://tapestry.apache.org/schema/tapestry_5_4.xsd">
+    <h2>Employee Bank Details</h2>
+    <div>
+        <div>
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>Bank</th>
+                        <th>Account-Number</th>
+                        <th>IFSC-Code</th>
+                        <th>IBAN</th>
+                        <th>Country</th>
+                        <th>City</th>
+                        <th>Branch</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>${bankName}</td>
+                        <td>${accountNumber}</td>
+                        <td>${ifscCode}</td>
+                        <td>${iban}</td>
+                        <td>${country}</td>
+                        <td>${city}</td>
+                        <td>${branchName}</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</t:container>
